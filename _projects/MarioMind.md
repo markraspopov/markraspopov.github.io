@@ -1,7 +1,7 @@
 
 ---
 layout: page
-title: MarioMind: Super Mario Bros. AI Agent
+title: "MarioMind: Super Mario Bros. AI Agent"
 description: Training an AI agent to play Super Mario Bros. using reinforcement learning and computer vision.
 img: assets/img/mariomind.png
 importance: 2
