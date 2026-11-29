@@ -82,3 +82,8 @@ This work was accepted as a poster at the **2026 IEEE International Conference o
 
 This material is based upon work supported by the National Science Foundation under Award No. 2553227.
 
+## Source Code
+
+The complete implementation is available on GitHub:
+
+[**GitHub Repository**](https://github.com/brooogrammer/Antimicrobial-Peptide-Representation)
