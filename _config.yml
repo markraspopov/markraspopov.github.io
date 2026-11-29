@@ -10,11 +10,14 @@ contact_note: >
   markraspopov0@gmail.com
   mraspop2@calstatela.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Work in progress new Mark Raspopov personal website. You can visit my official one at https://markraspopov.com
+  I am a senior at California State University, Los Angeles, pursuing dual degrees in Computer Science and Psychology, with minors in Biomedical Engineering and Mathematics.
+  I am an undergraduate AI researcher working on projects involving wildfire prediction and antimicrobial peptide discovery using machine learning.
+  I am a recipient of the Barry Goldwater Scholarship and hope to pursue a PhD and become an AI researcher.
+  I am passionate about using artificial intelligence to solve real-world problems, especially in healthcare and environmental science.
+  Outside of research, I serve as the President of the AI/ML Club and Vice President of RoboSubLA, where I enjoy leading projects, sharing my knowledge, and helping other students explore technology.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
 keywords: mark, raspopov, brogrammer, ai, machine-learning, research # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🤖 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
