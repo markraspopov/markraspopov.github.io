@@ -20,18 +20,6 @@ In this project, I developed a deep learning pipeline to learn compact represent
 
 I used ESMFold to predict the three-dimensional structures of peptides from their amino acid sequences. Each predicted structure was converted into a residue contact map, representing the spatial relationships between amino acids. Contact maps were resized to a standardized 64 × 64 representation to accommodate peptides of different lengths.
 
-<div class="row">
-    <div class="col-sm-6 mt-3 mt-md-0">
-        <img src="{{ '/assets/img/peptide_structure.png' | relative_url }}" alt="Predicted peptide structure" title="Predicted peptide structure" class="img-fluid rounded z-depth-1" style="max-width: 100%; height: auto;">
-    </div>
-    <div class="col-sm-6 mt-3 mt-md-0">
-        <img src="{{ '/assets/img/contact_map.png' | relative_url }}" alt="Peptide residue contact map" title="Peptide residue contact map" class="img-fluid rounded z-depth-1" style="max-width: 100%; height: auto;">
-    </div>
-</div>
-<div class="caption">
-    Three-dimensional peptide structures are converted into residue contact maps to represent spatial relationships between amino acids.
-</div>
-
 ### Structural Feature Learning
 
 I developed a residual convolutional neural network based on ContactGAN to extract structural features from peptide contact maps. The network uses residual connections to preserve information across layers and reconstructs its input maps to encourage the preservation of important structural information.
