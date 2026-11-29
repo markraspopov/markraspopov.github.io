@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: AI-Based Structural Representation Learning for Antimicrobial Peptide Discovery
@@ -23,10 +22,10 @@ I used ESMFold to predict the three-dimensional structures of peptides from thei
 
 <div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/peptide_structure.png" title="Predicted peptide structure" class="img-fluid rounded z-depth-1" %}
+        <img src="{{ '/assets/img/peptide_structure.png' | relative_url }}" alt="Predicted peptide structure" title="Predicted peptide structure" class="img-fluid rounded z-depth-1" style="max-width: 100%; height: auto;">
     </div>
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/contact_map.png" title="Peptide residue contact map" class="img-fluid rounded z-depth-1" %}
+        <img src="{{ '/assets/img/contact_map.png' | relative_url }}" alt="Peptide residue contact map" title="Peptide residue contact map" class="img-fluid rounded z-depth-1" style="max-width: 100%; height: auto;">
     </div>
 </div>
 <div class="caption">
@@ -63,7 +62,7 @@ I used UMAP to project the learned fingerprints into two dimensions to explore t
 
 <div class="row">
     <div class="col-sm-12 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/umap.png" title="UMAP visualization of learned structural fingerprints" class="img-fluid rounded z-depth-1" %}
+        <img src="{{ '/assets/img/umap.png' | relative_url }}" alt="UMAP visualization of learned structural fingerprints" title="UMAP visualization of learned structural fingerprints" class="img-fluid rounded z-depth-1" style="max-width: 100%; height: auto;">
     </div>
 </div>
 <div class="caption">
@@ -76,7 +75,7 @@ To examine the learned representations, I compared retrieved peptide pairs using
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/peptide_alignment.png" title="Structural alignment of retrieved peptides" class="img-fluid rounded z-depth-1" %}
+        <img src="{{ '/assets/img/peptide_alignment.png' | relative_url }}" alt="Structural alignment of retrieved peptides" title="Structural alignment of retrieved peptides" class="img-fluid rounded z-depth-1" style="max-width: 100%; height: auto;">
     </div>
 </div>
 <div class="caption">
@@ -94,3 +93,4 @@ This work was accepted as a poster at the **2026 IEEE International Conference o
 **M. Raspopov and J. A. Beltran**, "AI-Based Structural Representation Learning for Antimicrobial Peptide Discovery," accepted poster, 2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM), Dallas, TX, USA, December 1–4, 2026.
 
 This material is based upon work supported by the National Science Foundation under Award No. 2553227.
+
