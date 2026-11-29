@@ -4,7 +4,7 @@ title: AI-Based Structural Representation Learning for Antimicrobial Peptide Dis
 description: Deep learning for peptide structure representation and antimicrobial discovery.
 img: assets/img/umap.png
 importance: 1
-category: research
+category: work
 related_publications: true
 ---
 
